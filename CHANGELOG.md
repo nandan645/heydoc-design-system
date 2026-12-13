@@ -2,10 +2,9 @@
 
 All notable changes to the HeyDoc Design System. Format: [Keep a Changelog](https://keepachangelog.com), versions: [SemVer](https://semver.org).
 
-## Unreleased
-- `examples/explainer-film-v2.html`: 2:41 explainer film with Redcliffe Labs and Narayana Health scenes between Pathkind and MAHA-PULSE (standalone example). Narayana Health logo added to `assets/logos/`.
-
 ## [Unreleased]
+### Added
+- `examples/explainer-film-v2.html`: 2:41 explainer film with Redcliffe Labs and Narayana Health scenes between Pathkind and MAHA-PULSE (standalone example). Narayana Health logo added to `assets/logos/`.
 
 ## [1.1.1] · 2026-11-05
 ### Added
