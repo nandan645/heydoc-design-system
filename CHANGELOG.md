@@ -5,6 +5,7 @@ All notable changes to the HeyDoc Design System. Format: [Keep a Changelog](http
 ## [Unreleased]
 ### Added
 - `examples/explainer-film-v2.html`: 2:41 explainer film with Redcliffe Labs and Narayana Health scenes between Pathkind and MAHA-PULSE (standalone example). Narayana Health logo added to `assets/logos/`.
+- `examples/heydoc-discovery-deck.html`: HeyDoc AI discovery deck (Seed 2026), standalone example.
 
 ## [1.1.1] · 2026-11-05
 ### Added
